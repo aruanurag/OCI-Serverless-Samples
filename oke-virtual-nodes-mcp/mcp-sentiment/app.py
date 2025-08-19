@@ -1,6 +1,5 @@
 import json
 import gradio as gr
-from textblob import TextBlob
 from text_analysis import analyze_text
 def sentiment_analysis(text: str) -> str:
     """
